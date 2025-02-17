@@ -5,8 +5,8 @@ An app designed for cave diving survey and mapping purposes.
 
 [1. Menus and buttons](https://github.com/f0xdude/CaveDiveMap/wiki/Menus-and-Buttons)
 
-2. Calibration
+[2. Calibration](https://github.com/f0xdude/CaveDiveMap/wiki/Settings-and-calibration)
 
-3. Surveying 
+[3. Surveying](https://github.com/f0xdude/CaveDiveMap/wiki/Surveying)
 
-4. Viewing/Exporting data
+[4. Viewing/Exporting data](https://github.com/f0xdude/CaveDiveMap/wiki/Viewing-Exporting-Data)
