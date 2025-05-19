@@ -15,3 +15,4 @@ Once ready hit save and start swimming along the line to the next tieoff.
 The device will measure the line length to the next tieoff.
 
 After each tieoff, save a manual data point with accurate heading and go along.
+
