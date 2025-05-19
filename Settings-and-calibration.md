@@ -6,7 +6,7 @@ https://github.com/f0xdude/CaveDiveMap/blob/main/Manual/front.jpg
 Calibration is done by going to the settings section and pressing the "Detect Automatically" button below the threshold settings.
 You can then go back to the main screen and spin the wheel with your fingers to see if new data points are being recorded on each revolution.
 
-*update* Some models may not report consistent value for magnitude as it combines the axies.
+*update*:  Some models may not report consistent value for magnitude as it combines the axies.
 Added setting to choose which axis to use for wheel rotation detection instead of magnitude ( sum of 3 axis ).
 
 The wheel radius is also important for accurate distance measuring.
