@@ -10,3 +10,5 @@ An app designed for cave diving survey and mapping purposes.
 [3. Surveying](https://github.com/f0xdude/CaveDiveMap/wiki/Surveying)
 
 [4. Viewing/Exporting data](https://github.com/f0xdude/CaveDiveMap/wiki/Viewing-Exporting-Data)
+
+[5. Survey Wheel Assembly Tutorial](https://www.youtube.com/watch?v=DnRB_Dk9KNM)
